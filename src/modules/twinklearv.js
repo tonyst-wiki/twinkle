@@ -1010,6 +1010,8 @@ Twinkle.arv.callback.getAn3ReportData = async function(input) {
 
 	if (comment) {
 		comment += ' ~~~~';
+	} else {
+		comment = '~~~~';
 	}
 
 	const reportWikitext = '\n\n{{subst:AN3 report|diffs=' + difftext + '|warnings=' + warningtext + '|resolves=' + resolvetext + '|pagename=' + data.page + '|orig=' + origtext + '|comment=' + comment + '|uid=' + data.uid + '}}';
